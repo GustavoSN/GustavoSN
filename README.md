@@ -1,7 +1,7 @@
 # Gustavo Nishimura
 
-**Desenvolvedor de Software Pleno · Oracle APEX, PL/SQL e APIs REST**  
-Lins, SP, Brasil · [LinkedIn](https://www.linkedin.com/in/gustavo-nishimura-51393421a/)
+**Desenvolvedor de Software Pleno · Oracle APEX, PL/SQL e APIs REST**
+São Paulo, Brasil · [LinkedIn](https://www.linkedin.com/in/gustavo-nishimura-51393421a/)
 
 Na **CS CompuSoftware**, desenvolvo aplicações web com Oracle APEX, implemento regras de negócio em PL/SQL e integro sistemas por APIs REST. Também participo da migração de funcionalidades de sistemas em Delphi para a web.
 
@@ -28,4 +28,4 @@ Estou desenvolvendo uma aplicação para investigar inconsistências em folhas d
 
 Sou formado em **Engenharia da Computação pelo IFSP**. No meu TCC, desenvolvi em Python um projeto de aprendizado de máquina para prever resultados de partidas de basquete.
 
-Atualmente, estudo arquitetura de software, computação em nuvem e integração de modelos de IA com aplicações corporativas.
+Possuo a certificação **Building with the Claude API (Anthropic)** e, atualmente, estudo arquitetura de software, computação em nuvem (**OCI Architect Associate** em andamento) e integração de modelos de IA com aplicações corporativas.
